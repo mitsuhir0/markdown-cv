@@ -82,6 +82,10 @@ Okano, Mitsuhiro (2014) "A Note on Exchange Rate and Japanese Monetary Policy in
 
 ## Working Papers
 
+`Sep 2026`
+Ida, Daisuke and Okano, Mitsuhiro (2026) "Sectoral Inflation Dynamics and Determinacy: The Role of Forward-looking Rules
+" _SSRN_ 7475239. 
+
 `Jan 2026`
 Okano, Mitsuhiro (2026) "Equilibrium Selection and Closure in DSGE Solution Methods" _arXiv_ 2601.19329. (revised Sep. 2026)
 
