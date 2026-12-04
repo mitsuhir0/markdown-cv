@@ -173,7 +173,8 @@ See [certificate](https://www.efset.org/cert/DahUa2)
 
 _Economic Modeling_; 
 _Asian Economic Journal_;
-_Australian Economic Papers_
+_Australian Economic Papers_; 
+_International Journal of Economic Theory_
 
 
 ## Teaching
