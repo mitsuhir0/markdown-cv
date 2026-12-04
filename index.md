@@ -13,7 +13,7 @@ Associate Professor, Faculty of Economics, Osaka Gakuin University
 <a href="okano@ogu.ac.jp">okano@ogu.ac.jp</a>
 | <a href="https://mitsuhirookano.netlify.app/">https://mitsuhirookano.netlify.app/</a>
 <br />
-Last updated: September 2026
+Last updated: December 2026
 <br />
 </div>
 
@@ -32,7 +32,7 @@ __Ph.D. in Economics__, Kwansei Gakuin University
 __MA in Economics__, Kwansei Gakuin University 
 
 `2005`
-__BA in Economics withdrawal__ (because of grade-skipping), Kwansei Gakuin University 
+__BA in Economics__ (withdrew early due to grade-skipping), Kwansei Gakuin University 
 
 
 ## Employment
@@ -259,6 +259,6 @@ Japan Society of Monetary Economics;
 
 <!-- ### Footer
 
-Last updated: September 2026 -->
+Last updated: December 2026 -->
 
 
