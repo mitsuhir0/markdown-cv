@@ -13,7 +13,7 @@ Associate Professor, Faculty of Economics, Osaka Gakuin University
 <a href="okano@ogu.ac.jp">okano@ogu.ac.jp</a>
 | <a href="https://mitsuhirookano.netlify.app/">https://mitsuhirookano.netlify.app/</a>
 <br />
-Last updated: December 2026
+Last updated: September 2026
 <br />
 </div>
 
@@ -32,7 +32,7 @@ __Ph.D. in Economics__, Kwansei Gakuin University
 __MA in Economics__, Kwansei Gakuin University 
 
 `2005`
-__BA in Economics__ (withdrew early due to grade-skipping), Kwansei Gakuin University 
+__BA in Economics withdrawal__ (because of grade-skipping), Kwansei Gakuin University 
 
 
 ## Employment
@@ -41,7 +41,7 @@ __BA in Economics__ (withdrew early due to grade-skipping), Kwansei Gakuin Unive
 __Associate Professor__, Faculty of Economics, Osaka Gakuin University
 
 `2015-2019`
-__Associate Professor__, Faculty of Economics, Osaka Gakuin University
+__Lecturer__, Faculty of Economics, Osaka Gakuin University
 
 `2011-2015`
 __Researcher__, Analysis Team, Asia Pacific Institute of Research (APIR)
@@ -173,8 +173,7 @@ See [certificate](https://www.efset.org/cert/DahUa2)
 
 _Economic Modeling_; 
 _Asian Economic Journal_;
-_Australian Economic Papers_; 
-_International Journal of Economic Theory_
+_Australian Economic Papers_
 
 
 ## Teaching
@@ -259,6 +258,6 @@ Japan Society of Monetary Economics;
 
 <!-- ### Footer
 
-Last updated: December 2026 -->
+Last updated: September 2026 -->
 
 
