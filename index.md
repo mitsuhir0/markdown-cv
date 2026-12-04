@@ -4,6 +4,8 @@ title: Mitsuhiro Okano's CV
 ---
 # Mitsuhiro Okano
 
+**The current version of my CV is maintained as a PDF: [Curriculum Vitae (PDF)](https://mitsuhirookano.netlify.app/uploads/cv.pdf). This page is no longer updated.**
+
 Associate Professor, Faculty of Economics, Osaka Gakuin University
 
 <div id="webaddress">
@@ -111,7 +113,7 @@ Okano, Mitsuhiro (2013) "Monetary Policy and Natural Disasters: An Extension and
 Japanese Economic Association Spring Meeting, Osaka Metropolitan University.
 
 `Sep 2023`
-Japan Society of Monetary Economics Autumn Meeting, Kyushu University.
+Japan Society of Monetary Economics Autumn Meeting, Kitakyushu University.
 
 `Sep 2017`
 Japan Society of Monetary Economics Autumn Meeting, Kagoshima University.
