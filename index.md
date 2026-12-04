@@ -41,7 +41,7 @@ __BA in Economics withdrawal__ (because of grade-skipping), Kwansei Gakuin Unive
 __Associate Professor__, Faculty of Economics, Osaka Gakuin University
 
 `2015-2019`
-__Lecturer__, Faculty of Economics, Osaka Gakuin University
+__Associate Professor__, Faculty of Economics, Osaka Gakuin University
 
 `2011-2015`
 __Researcher__, Analysis Team, Asia Pacific Institute of Research (APIR)
@@ -111,7 +111,7 @@ Okano, Mitsuhiro (2013) "Monetary Policy and Natural Disasters: An Extension and
 Japanese Economic Association Spring Meeting, Osaka Metropolitan University.
 
 `Sep 2023`
-Japan Society of Monetary Economics Autumn Meeting, Kitakyushu University.
+Japan Society of Monetary Economics Autumn Meeting, Kyushu University.
 
 `Sep 2017`
 Japan Society of Monetary Economics Autumn Meeting, Kagoshima University.
